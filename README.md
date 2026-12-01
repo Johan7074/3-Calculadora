@@ -1,7 +1,7 @@
-#### Calculadora Web
-#Tercera actividad de ADSO
+# Calculadora Web
+## Tercera actividad de ADSO
 
-Una aplicación web interactiva diseñada para realizar operaciones matemáticas básicas de forma rápida, intuitiva y directa desde el navegador.
+> Una aplicación web interactiva diseñada para realizar operaciones matemáticas básicas de forma rápida, intuitiva y directa desde el navegador.
 
 ---
 
@@ -9,7 +9,7 @@ Una aplicación web interactiva diseñada para realizar operaciones matemáticas
 
 ---
 
-![Vista previa de Johan7074](https://github.com)
+![Vista previa de Johan7074](./assets/preview.png)
 
 ### Características
 
