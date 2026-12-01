@@ -1,7 +1,7 @@
 # Calculadora Web
 ## Tercera actividad de ADSO
 
-> Una aplicación web interactiva diseñada para realizar operaciones matemáticas básicas de forma rápida, intuitiva y directa desde el navegador.
+> Una aplicación web interactiva minimalista diseñada para realizar operaciones matemáticas básicas de forma rápida, intuitiva y directa desde el navegador.
 
 ---
 
@@ -13,9 +13,9 @@
 
 ### Características
 
-* **Operaciones básicas:** Soporte para suma, resta, multiplicación y división.
+* **Operaciones básicas:** Soporte para suma, resta, multiplicación, división y potencia.
 * **Interfaz limpia:** Diseño visual estructurado con estilos dedicados para una lectura cómoda de botones y resultados.
-* **Lógica interactiva:** Procesamiento dinámico de cálculos y limpieza de pantalla mediante JavaScript puro.
+* **Lógica interactiva:** Procesamiento dinámico de cálculos y limpieza de pantalla mediante JavaScript.
 
 ### Estructura del proyecto
 
