@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora - Taller ADSO SENA</title>
+  <link rel="stylesheet" href="Style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="badge-sena">SENA - ADSO</div>
+      <h1>Calculadora Básica</h1>
+      <p class="subtitle">Ingresa dos números y selecciona la operación</p>
+    </header>
+
+    <section class="calculator-card">
+      <div class="form-group">
+        <label for="num1">Primer Número (A)</label>
+        <input type="number" id="num1" placeholder="Ej: 10" />
+      </div>
+
+      <div class="form-group">
+        <label for="operacion">Operación</label>
+        <!-- Dropdown custom: botón + lista oculta -->
+        <div class="dropdown" id="dropdownOperacion">
+          <button type="button" class="dropdown-btn" id="dropdownBtn" aria-haspopup="listbox" aria-expanded="false">
+            <span class="dropdown-text" id="dropdownText">Suma (+)</span>
+            <svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" id="dropdownMenu" role="listbox" aria-label="Seleccionar operación" hidden>
+            <li class="dropdown-item" role="option" data-value="sumar" aria-selected="true">Suma (+)</li>
+            <li class="dropdown-item" role="option" data-value="restar">Resta (-)</li>
+            <li class="dropdown-item" role="option" data-value="multiplicar">Multiplicación (×)</li>
+            <li class="dropdown-item" role="option" data-value="dividir">División (÷)</li>
+            <li class="dropdown-item" role="option" data-value="potencia">Potencia (**)</li>
+          </ul>
+          <!-- Input hidden para mantener compatibilidad con el JS existente -->
+          <input type="hidden" id="operacion" name="operacion" value="sumar" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="num2">Segundo Número (B)</label>
+        <input type="number" id="num2" placeholder="Ej: 5" />
+      </div>
+
+      <div class="btn-group">
+        <button class="btn-calc" onclick="procesarCalculo()">Calcular</button>
+        <button class="btn-clear" onclick="borrar()">Limpiar</button>
+      </div>
+
+      <div class="resultado-box">
+        <span class="resultado-label">Resultado</span>
+        <span id="valorResultado" class="resultado-valor">0</span>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
